@@ -1,7 +1,6 @@
 # The Growing Media Solutions
 
     npm install
-    cp .env.example .env   # add your Web3Forms key
     npm run dev
 
 Pages: / , /about , /services , /portfolio , /case-studies , /careers , /contact
