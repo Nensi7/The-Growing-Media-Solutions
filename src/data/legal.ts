@@ -1,0 +1,60 @@
+export type Item = string | [string, string]
+export type Block = string | { h3: string } | { ul: Item[] }
+export type Sec = { h: string; icon?: "file" | "eye" | "lock" | "check" | "alert"; blocks: Block[] }
+export const updated = "Last Updated: February 10, 2026"
+
+export const privacy = {
+  intro: 'At The Growing Media Solutions ("we," "our," or "us"), we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our services.',
+  sections: [
+    { h: "Information We Collect", icon: "file", blocks: [
+      { h3: "Personal Information" }, "We may collect personal information that you voluntarily provide to us when you:",
+      { ul: ["Fill out contact forms or request consultations", "Subscribe to our newsletter or marketing communications", "Create an account or register for our services", "Participate in surveys, promotions, or contests", "Communicate with us via email, phone, or chat"] },
+      "This information may include your name, email address, phone number, company name, job title, and any other information you choose to provide.",
+      { h3: "Automatically Collected Information" }, "When you visit our website, we automatically collect certain information about your device and browsing activity, including:",
+      { ul: ["IP address and browser type", "Operating system and device information", "Pages visited and time spent on our site", "Referring website and search terms used", "Cookies and similar tracking technologies"] }] },
+    { h: "How We Use Your Information", icon: "eye", blocks: ["We use the information we collect for various purposes, including:",
+      { ul: ["Providing, maintaining, and improving our services", "Responding to your inquiries and customer service requests", "Sending you marketing communications and promotional materials (with your consent)", "Analyzing website usage and optimizing user experience", "Detecting, preventing, and addressing technical issues or fraudulent activity", "Complying with legal obligations and enforcing our terms and policies", "Personalizing your experience and delivering relevant content"] }] },
+    { h: "Information Sharing and Disclosure", icon: "lock", blocks: ["We do not sell, rent, or trade your personal information to third parties. We may share your information only in the following circumstances:",
+      { ul: [["Service Providers:", "We may share information with trusted third-party service providers who assist us in operating our website, conducting our business, or servicing you (e.g., email service providers, analytics platforms, hosting services)."], ["Legal Requirements:", "We may disclose your information if required by law, court order, or governmental regulation, or to protect our rights, property, or safety."], ["Business Transfers:", "In the event of a merger, acquisition, or sale of assets, your information may be transferred to the acquiring entity."], ["With Your Consent:", "We may share your information for any other purpose with your explicit consent."]] }] },
+    { h: "Data Security", blocks: ["We implement appropriate technical and organizational security measures to protect your personal information from unauthorized access, alteration, disclosure, or destruction. However, no method of transmission over the internet or electronic storage is 100% secure, and we cannot guarantee absolute security."] },
+    { h: "Your Privacy Rights", blocks: ["Depending on your location, you may have certain rights regarding your personal information, including:",
+      { ul: [["Access:", "Request access to the personal information we hold about you"], ["Correction:", "Request correction of inaccurate or incomplete information"], ["Deletion:", "Request deletion of your personal information"], ["Opt-Out:", "Unsubscribe from marketing communications at any time"], ["Data Portability:", "Request a copy of your data in a structured format"]] },
+      "To exercise any of these rights, please contact us using the information provided below."] },
+    { h: "Cookies and Tracking Technologies", blocks: ["We use cookies and similar tracking technologies to enhance your browsing experience, analyze site traffic, and understand user behavior. You can control cookie preferences through your browser settings, but disabling cookies may affect the functionality of our website."] },
+    { h: "Third-Party Links", blocks: ["Our website may contain links to third-party websites. We are not responsible for the privacy practices or content of these external sites. We encourage you to review the privacy policies of any third-party sites you visit."] },
+    { h: "Children's Privacy", blocks: ["Our services are not intended for individuals under the age of 18. We do not knowingly collect personal information from children. If we become aware that we have collected information from a child, we will take steps to delete such information promptly."] },
+    { h: "Changes to This Privacy Policy", blocks: ['We may update this Privacy Policy from time to time to reflect changes in our practices or legal requirements. We will notify you of any material changes by posting the updated policy on this page with a new "Last Updated" date. We encourage you to review this policy periodically.'] },
+  ] as Sec[],
+  contact: "If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:",
+}
+
+export const terms = {
+  intro: 'Welcome to The Growing Media Solutions. These Terms of Service ("Terms") govern your access to and use of our website, services, and products. By accessing or using our services, you agree to be bound by these Terms. If you do not agree with any part of these Terms, please do not use our services.',
+  sections: [
+    { h: "Acceptance of Terms", icon: "check", blocks: ["By accessing our website or engaging our services, you acknowledge that you have read, understood, and agree to be bound by these Terms, as well as our Privacy Policy. These Terms apply to all visitors, users, and others who access or use our services."] },
+    { h: "Description of Services", icon: "file", blocks: ["The Growing Media Solutions provides digital marketing services, including but not limited to:",
+      { ul: ["Website development and design", "Search engine optimization (SEO)", "Social media marketing and management", "Content creation and strategy", "Digital advertising campaigns", "Analytics and performance reporting"] },
+      "We reserve the right to modify, suspend, or discontinue any aspect of our services at any time without prior notice."] },
+    { h: "User Responsibilities", blocks: [{ h3: "Account Registration" }, "When creating an account or engaging our services, you agree to:",
+      { ul: ["Provide accurate, current, and complete information", "Maintain the security of your account credentials", "Notify us immediately of any unauthorized use of your account", "Accept responsibility for all activities under your account"] },
+      { h3: "Prohibited Activities" }, "You agree not to:",
+      { ul: ["Use our services for any illegal or unauthorized purpose", "Violate any applicable laws, regulations, or third-party rights", "Transmit viruses, malware, or other harmful code", "Attempt to gain unauthorized access to our systems or networks", "Interfere with or disrupt the integrity or performance of our services", "Engage in any form of harassment, abuse, or harmful behavior", "Impersonate any person or entity or misrepresent your affiliation"] }] },
+    { h: "Intellectual Property Rights", blocks: [{ h3: "Our Content" }, "All content, materials, and intellectual property on our website and in our services, including but not limited to text, graphics, logos, images, software, and design elements, are owned by or licensed to The Growing Media Solutions and are protected by copyright, trademark, and other intellectual property laws.",
+      { h3: "Client Content" }, "You retain ownership of any content, materials, or information you provide to us. By providing such content, you grant us a non-exclusive, worldwide, royalty-free license to use, reproduce, modify, and display the content solely for the purpose of providing our services to you.",
+      { h3: "Work Product" }, "Upon full payment for our services, you will own the final deliverables created specifically for you. We retain the right to use general methodologies, techniques, and knowledge gained during our engagement for other clients."] },
+    { h: "Payment and Billing", blocks: ["Payment terms will be specified in individual service agreements or proposals. General payment terms include:",
+      { ul: ["Invoices are due within the timeframe specified in your agreement", "Late payments may incur additional fees or interest charges", "We reserve the right to suspend services for non-payment", "All fees are non-refundable unless otherwise stated in writing", "You are responsible for all applicable taxes"] }] },
+    { h: "Confidentiality", blocks: ["Both parties agree to maintain the confidentiality of any proprietary or confidential information disclosed during the course of our engagement. This obligation survives the termination of our services and continues for a reasonable period thereafter."] },
+    { h: "Limitation of Liability", icon: "alert", blocks: ["To the maximum extent permitted by law:",
+      { ul: ['Our services are provided "as is" without warranties of any kind, either express or implied', "We do not guarantee specific results or outcomes from our services", "We are not liable for any indirect, incidental, special, consequential, or punitive damages", "Our total liability shall not exceed the amount paid by you for the specific service giving rise to the claim", "We are not responsible for third-party services, platforms, or content"] }] },
+    { h: "Indemnification", blocks: ["You agree to indemnify, defend, and hold harmless The Growing Media Solutions, its officers, directors, employees, and agents from any claims, liabilities, damages, losses, or expenses arising from your use of our services, violation of these Terms, or infringement of any third-party rights."] },
+    { h: "Termination", blocks: ["Either party may terminate services under the following conditions:",
+      { ul: ["With written notice as specified in the service agreement", "Immediately for material breach of these Terms", "Immediately if required by law or regulatory authority"] },
+      "Upon termination, you remain responsible for any outstanding payments, and certain provisions of these Terms will survive termination."] },
+    { h: "Dispute Resolution", blocks: ["In the event of any dispute arising from these Terms or our services, both parties agree to first attempt to resolve the matter through good-faith negotiation. If negotiation fails, disputes may be resolved through mediation or arbitration as mutually agreed upon."] },
+    { h: "Governing Law", blocks: ["These Terms shall be governed by and construed in accordance with the laws of the jurisdiction in which The Growing Media Solutions operates, without regard to its conflict of law provisions."] },
+    { h: "Changes to These Terms", blocks: ['We reserve the right to modify these Terms at any time. We will notify you of any material changes by posting the updated Terms on this page with a new "Last Updated" date. Your continued use of our services after such changes constitutes acceptance of the modified Terms.'] },
+    { h: "Severability", blocks: ["If any provision of these Terms is found to be invalid or unenforceable, the remaining provisions will continue in full force and effect."] },
+  ] as Sec[],
+  contact: "If you have any questions or concerns about these Terms of Service, please contact us:",
+}
